@@ -13,7 +13,7 @@ function draw() {
   rect(0,0,width,30);
   fill('black');  
   text("mouseX:" + round(mouseX) + " mouseY:"+round(mouseY),10,20);
-  framerate(10);
+  frameRate(1000);
   fill('indianred');
   ellipse(mouseX,mouseY,10);
 }

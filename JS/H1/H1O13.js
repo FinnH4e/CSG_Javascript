@@ -16,12 +16,13 @@ function draw() {
   
   xJOS = constrain(mouseX,100,450);
   
-  scale(1);
+
   translate(xJOS,225);
 
   // in de volgende regels wordt JOS getekend
 
   push();
+  scale(0.5);
   noStroke();
   fill('indianred');
   ellipse(0,0,150);
