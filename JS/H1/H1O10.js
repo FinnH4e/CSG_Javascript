@@ -1,3 +1,5 @@
+var TekenGrootte = 80;
+
 function setup() {
   canvas = createCanvas(450,450);
   canvas.parent('processing');
@@ -15,5 +17,5 @@ function draw() {
   text("mouseX:" + round(mouseX) + " mouseY:"+round(mouseY),10,20);
   frameRate(1000);
   fill('indianred');
-  ellipse(mouseX,mouseY,10);
+  ellipse(mouseX,mouseY,TekenGrootte);
 }
