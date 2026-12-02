@@ -9,6 +9,7 @@ function setup() {
 function draw() {
   background('cornflowerblue');
   schaal = 1 + mouseY / height;
+  tekenZon(mouseX,schaal)
 
   // teken de grond
   fill('wheat');
@@ -19,6 +20,7 @@ function draw() {
   tekenBoom(700);
   tekenBoom(900);
 }
+
 
 function tekenHuis() {
   push();
@@ -40,5 +42,13 @@ function tekenBoom(x) {
   rect(x,130,40,130);
   fill('olive');
   ellipse(x + 20,130,100,150);
+  pop();
+}
+
+function tekenZon(x,s) {
+  push()
+  fill('orange');
+  scale(s);
+  ellipse(x,200,300);
   pop();
 }
