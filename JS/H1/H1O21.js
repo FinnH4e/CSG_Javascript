@@ -22,9 +22,11 @@ function draw() {
 
   if (mouseIsPressed == true && snelheid == 5) {
       fill('green');
+      var diameter = 100;
   }
   else {
     fill('dodgerblue');
+    var diameter = 200;
   }
   
   if (x>880) {
