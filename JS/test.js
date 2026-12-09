@@ -1,14 +1,24 @@
+var Kliks = 0;
+
 function setup() {
   canvas = createCanvas(450,450);
-  background('silver');
+  background('midnightblue');
   canvas.parent('processing');
   //noLoop();
 }
 
 function draw() {
   noStroke();
-  fill('steelblue');
-  ellipse(0,0,800);
-  fill('deepskyblue');
-  ellipse(450,450,400);
+  translate(25,100);
+
+  if (mouseIsPressed && mouseButton === LEFT) {
+    Kliks += 1;
+    fill('red');
+  }
+
+  else {
+    fill('orange');
+  }
+
+triangle(200,0, 100,200, 300,200);
 }
