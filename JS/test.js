@@ -17,7 +17,13 @@ function draw() {
   }
 
   else {
+
+    fill('White')
+    textSize(30);
+    text("Kliks:", 10, 0);
+
     fill('orange');
+
   }
 
 triangle(200,0, 100,200, 300,200);
